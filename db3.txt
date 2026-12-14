@@ -49,6 +49,7 @@
       "name": "CK",
       "type": 1,
       "api": "https://www.ckzy1.com/api.php/provide/vod",
+      "playUrl": "https://ckzy3.com/?url=",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -219,7 +220,7 @@
       "key": "madou",
       "name": "91麻豆",
       "type": 1,
-      "api": "https://91md.me/api.php/provide/vod",
+      "api": "https://www.9191md.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -228,7 +229,7 @@
       "key": "aosika",
       "name": "奥斯卡资源",
       "type": 1,
-      "api": "https://aosikazy.com/api.php/provide/vod",
+      "api": "https://aosikazy9.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -246,7 +247,7 @@
       "key": "fanhao",
       "name": "番号资源",
       "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod",
+      "api": "https://www.fhzy1.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -264,7 +265,7 @@
       "key": "shayu",
       "name": "鲨鱼资源",
       "type": 1,
-      "api": "https://shayuapi.com/api.php/provide/vod",
+      "api": "https://www.shayuzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -318,7 +319,8 @@
       "key": "仓库",
       "name": "仓库",
       "type": 1,
-      "api": "https://hsckzy888.com/api.php/provide/vod/at/json",
+      "api": "https://hsckzy.vip/api.php/provide/vod/at/json",
+      "playUrl": "https://jx.bfhsck.com/m3u8/?url=",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -327,7 +329,8 @@
       "key": "玉兔",
       "name": "玉兔",
       "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/?ac=list",
+      "api": "https://yutuzy9.com/api.php/provide/vod/?ac=list",
+      "playUrl": "https://yutujx.com/?url=",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
