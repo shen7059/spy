@@ -29,3 +29,27 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: edge-45ed6249.pages.dev
+- name: 优选域名-34
+    server: cnamefuckxxs.yuchen.icu
+    port: 443
+    type: trojan
+    password: 11b8b36a-f547-4f98-a460-1da717f13cc3
+    sni: edge-45ed6249.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: edge-45ed6249.pages.dev
+- name: 优选域名-35
+    server: cloudflare-ip.mofashi.ltd
+    port: 443
+    type: trojan
+    password: 11b8b36a-f547-4f98-a460-1da717f13cc3
+    sni: edge-45ed6249.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: edge-45ed6249.pages.dev        
